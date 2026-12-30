@@ -1,23 +1,36 @@
-# Nikhil Saji — Mechanical Design Portfolio
+# Nikhil Saji | Mechanical Design Portfolio
 
-MSc Mechanical Engineering Design (Distinction), University of Huddersfield.
-Based in Leeds, UK. Design and analysis with SolidWorks, ANSYS Fluent and Abaqus.
+Mechanical engineer based in Leeds, UK. MSc Mechanical Engineering Design (Distinction), University of Huddersfield. BTech Mechanical Engineering, College of Engineering Adoor.
 
-## Skills
-
-- CAD: SolidWorks, AutoCAD, Revit, Onshape
-- Analysis: ANSYS Fluent (CFD), Abaqus (FEA)
-- Design: GD&T drawings, BOMs, DFM/DFA, gear/shaft/bearing sizing
-- Operations: robotic floor fault response, BMS temperature monitoring (Tridium Niagara)
+I take designs from concept to CAD, check them with simulation and calculation, then change what the results show is weak.
 
 ## Projects
 
-- **F1 Radiator Heat Transfer — CFD** — SolidWorks model, ANSYS Fluent analysis, 27% drag reduction from diffuser redesign.
-- **Two-Stage Gearbox** — 30:1 reduction gearbox for airport baggage conveyor.
-- **Railway Bracing FEA** — structural analysis in Abaqus.
-- **Automated Hydroponic Unit** — product design and packaging.
-- **Sheet-Metal Enclosure** — sheet metal design, flat pattern, manufacturing drawing and BOM. (In progress)
+| Project | Tools | Result |
+| --- | --- | --- |
+| [Automated hydroponic growing unit](projects/hydroponic-growing-unit) | SolidWorks, ANSYS Mechanical, OSRAM lighting tool | Peak stress cut by 84% after an FEA-led redesign |
+| [F1 car aerodynamics](projects/f1-aerodynamics-cfd) | SolidWorks, ANSYS Fluent | Drag coefficient cut by 27% with a new diffuser |
+| [Two-stage gearbox](projects/two-stage-gearbox) | SolidWorks, hand calculations | 30:1 reduction, 175.5 Nm output for a baggage conveyor |
+| [Railway bracing FEA](projects/railway-bracing-fea) | Abaqus | Best radius and crimping pressure found with a Pareto study |
+| Sheet-metal enclosure | SolidWorks | In progress: flat pattern, manufacturing drawing and BOM |
+
+### Automated hydroponic growing unit
+
+<img src="projects/hydroponic-growing-unit/images/final-design.png" width="600" alt="SolidWorks model of the hydroponic growing unit with height-adjustable LED cover">
+
+A compact indoor unit that grows 14 lettuces under a height-adjustable LED cover. [Read more](projects/hydroponic-growing-unit)
+
+### F1 car aerodynamics
+
+A CFD study of where drag comes from on an F1 car, and how a diffuser change reduces it. [Read more](projects/f1-aerodynamics-cfd)
+
+## Skills
+
+- **CAD:** SolidWorks, AutoCAD, Revit, Onshape
+- **Analysis:** ANSYS Fluent (CFD), ANSYS Mechanical and Abaqus (FEA), MATLAB
+- **Design:** GD&T drawings, BOMs, DFM/DFA, gear, shaft and bearing sizing
+- **Operations:** robotic floor fault response, BMS temperature monitoring (Tridium Niagara)
 
 ## Contact
 
-LinkedIn: linkedin.com/in/nikhil-saji-854480152
+[LinkedIn](https://www.linkedin.com/in/nikhil-saji-854480152)
